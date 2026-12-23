@@ -1,0 +1,21 @@
+{
+  "name": "ads-autopilot",
+  "version": "1.0.0",
+  "description": "Audit paid ads, find wasted spend, launch campaigns and run recurring reviews inside limits you set. For Google, Meta and other ad platforms.",
+  "author": {
+    "name": "Adport",
+    "email": "yannick@adport.dev",
+    "url": "https://adport.dev"
+  },
+  "homepage": "https://github.com/ynnickw/ads-autopilot",
+  "repository": "https://github.com/ynnickw/ads-autopilot",
+  "license": "Apache-2.0",
+  "keywords": [
+    "google-ads",
+    "meta-ads",
+    "paid-media",
+    "ppc",
+    "ads-audit",
+    "claude-skill"
+  ]
+}

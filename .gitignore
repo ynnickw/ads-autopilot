@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+ads-autopilot.json
+ledger.jsonl
+action.json
+*.csv
+*.zip
+.env*
+.DS_Store
+!examples/search-terms.csv

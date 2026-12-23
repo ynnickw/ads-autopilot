@@ -1,0 +1,12 @@
+{
+  "name": "ads-autopilot",
+  "description": "Paid ads audits and recurring reviews by Adport.",
+  "owner": { "name": "Adport" },
+  "plugins": [
+    {
+      "name": "ads-autopilot",
+      "source": "./",
+      "description": "Audit paid ads, plan campaigns and review proposed changes with Adport, another connector or CSV exports."
+    }
+  ]
+}

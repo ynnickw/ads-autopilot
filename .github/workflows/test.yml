@@ -1,0 +1,28 @@
+name: Skill checks
+on:
+  pull_request:
+  push:
+  schedule:
+    - cron: '17 7 * * 1'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ynnickw/adport
+          ref: main
+          path: upstream
+          persist-credentials: false
+          sparse-checkout: |
+            packages/mcp/test/fixtures
+            packages/core/src/tools
+            packages/google/src
+            packages/linkedin/src
+      - run: python3 -m unittest discover -s tests
+      - run: python3 tests/check_catalog.py upstream
